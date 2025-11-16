@@ -1,0 +1,30 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier"
+  },
+  "nav": {
+    "home": "Accueil",
+    "search": "Rechercher",
+    "bookings": "Mes Réservations",
+    "favorites": "Favoris",
+    "account": "Compte",
+    "login": "Se Connecter",
+    "signup": "S'inscrire",
+    "logout": "Se Déconnecter"
+  },
+  "home": {
+    "title": "Trouvez Votre Séjour Parfait",
+    "subtitle": "Découvrez des propriétés incroyables pour votre prochaine aventure",
+    "searchPlaceholder": "Où allez-vous?",
+    "searchButton": "Rechercher"
+  }
+}

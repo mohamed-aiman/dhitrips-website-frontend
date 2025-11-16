@@ -1,0 +1,30 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ha ocurrido un error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar"
+  },
+  "nav": {
+    "home": "Inicio",
+    "search": "Buscar",
+    "bookings": "Mis Reservas",
+    "favorites": "Favoritos",
+    "account": "Cuenta",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar Sesión"
+  },
+  "home": {
+    "title": "Encuentra Tu Estadía Perfecta",
+    "subtitle": "Descubre propiedades increíbles para tu próxima aventura",
+    "searchPlaceholder": "¿A dónde vas?",
+    "searchButton": "Buscar"
+  }
+}
